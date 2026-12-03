@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saint Andrews Secondary School</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Website icon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <nav class="navbar navbar-expand-lg sticky-top"
+        style="background-color: rgb(97, 93, 145);">
+
+        <div class="container-fluid d-flex flex-column">
+
+            <!-- Logo and school name -->
+            <div class="d-flex align-items-center mb-2">
+
+                <img src="logo.png"
+                    alt="Saint Andrews logo"
+                    width="50"
+                    height="50">
+
+                <h5 class="ms-2 mb-0">
+                    Saint Andrews Secondary School
+                </h5>
+
+            </div>
+
+            <!-- Navigation and search section -->
+            <div class="w-100 d-flex align-items-center justify-content-between flex-wrap">
+
+                <!-- Mobile toggle button -->
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarScroll"
+                    aria-controls="navbarScroll"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarScroll">
+
+                    <!-- Navigation tabs -->
+                    <ul class="navbar-nav me-auto">
+
+                        <li class="nav-item me-3">
+                            <a class="nav-link active" href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item me-3">
+                            <a class="nav-link" href="About school .html">
+                                About School
+                            </a>
+                        </li>
+
+                        <li class="nav-item me-3">
+                            <a class="nav-link" href="Academics.html">
+                                Academics
+                            </a>
+                        </li>
+
+                         <li class="nav-item me-3">
+                            <a class="nav-link" href="classes.html">
+                                Classes
+                            </a>
+                        </li>
+
+                       
+                        </li>
+
+                    </ul>
+                    <!-- Social media icons -->
+                    <div class="navbar-social">
+
+                        <a href="https://www.facebook.com/" target="_blank">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/" target="_blank">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="https://www.youtube.com/" target="_blank">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                        <a href="https://www.tiktok.com/" target="_blank">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+
+                        <a href="https://x.com/" target="_blank">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- Search bar -->
+                    <form class="d-flex me-3">
+
+                        <input class="form-control me-2"
+                            type="search"
+                            placeholder="Search"
+                            aria-label="Search">
+
+                        <button class="btn btn-dark" type="submit">
+                            Search
+                        </button>
+
+                    </form>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Image slider -->
+    <div id="carouselExampleSlidesOnly"
+        class="carousel slide position-relative"
+        data-bs-ride="carousel">
+
+        <!-- School logo overlay -->
+        <img src="logo.png"
+            alt="Saint Andrews logo"
+            class="school">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+
+                <img src="1.jpg"
+                    class="d-block w-100"
+                    alt="School image 1"
+                    style="height: 450px; object-fit: cover;">
+
+            </div>
+
+            <div class="carousel-item">
+
+                <img src="2.jpg"
+                    class="d-block w-100"
+                    alt="School image 2"
+                    style="height: 450px; object-fit: cover;">
+
+            </div>
+
+            <div class="carousel-item">
+
+                <img src="Students 2.jpg"
+                    class="d-block w-100"
+                    alt="School image 3"
+                    style="height: 450px; object-fit: cover;">
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- Welcome message -->
+    <div class="welcome">
+
+        <hr>
+
+        <h1>Welcome to Saint Andrews Secondary School</h1>
+
+        <br>
+
+        <p>
+            Building Knowledge, Discipline and brighter future
+            through Quality education
+        </p>
+
+        <br>
+
+        <hr>
+
+    </div>
+
+
+    <!-- School pictures (each with its own carousel) -->
+    <div class="container mt-4">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <h5 class="text-center">Our Students</h5>
+
+                <div id="carouselStudents" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselStudents" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselStudents" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    </div>
+
+                    <div class="carousel-inner rounded-3">
+
+                        <div class="carousel-item active">
+                            <img src="students-hallway.jpg" class="d-block w-100 picture-hover" alt="Our students 1" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="students-field.jpg" class="d-block w-100 picture-hover" alt="Our students 2" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselStudents" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselStudents" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h5 class="text-center">Latest News</h5>
+
+                <div id="carouselNews" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3500">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselNews" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselNews" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    </div>
+
+                    <div class="carousel-inner rounded-3">
+
+                        <div class="carousel-item active">
+                            <img src="news.jpg" class="d-block w-100 picture-hover" alt="School news 1" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="news .jpg" class="d-block w-100 picture-hover" alt="School news 2" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselNews" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselNews" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h5 class="text-center">Classes</h5>
+
+                <div id="carouselClasses" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselClasses" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselClasses" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    </div>
+
+                    <div class="carousel-inner rounded-3">
+
+                        <div class="carousel-item active">
+                            <img src="classes.jpg" class="d-block w-100 picture-hover" alt="School classes 1" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="students-classrom.jpg" class="d-block w-100 picture-hover" alt="School classes 2" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselClasses" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselClasses" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h5 class="text-center">Library</h5>
+
+                <div id="carouselLibrary" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4500">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselLibrary" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselLibrary" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    </div>
+
+                    <div class="carousel-inner rounded-3">
+
+                        <div class="carousel-item active">
+                            <img src="library.jpg" class="d-block w-100 picture-hover" alt="School library 1" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="library 2.jpg" class="d-block w-100 picture-hover" alt="School library 2" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselLibrary" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselLibrary" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h5 class="text-center">Sports</h5>
+
+                <div id="carouselSports" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselSports" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselSports" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    </div>
+
+                    <div class="carousel-inner rounded-3">
+
+                        <div class="carousel-item active">
+                            <img src="sportss.jpg" class="d-block w-100 picture-hover" alt="School sports 1" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="sports 2.jpg" class="d-block w-100 picture-hover" alt="School sports 2" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselSports" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselSports" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <h5 class="text-center">School Campus</h5>
+
+                <div id="carouselCampus" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5500">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselCampus" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselCampus" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    </div>
+
+                    <div class="carousel-inner rounded-3">
+
+                        <div class="carousel-item active">
+                            <img src="campus.jpg" class="d-block w-100 picture-hover" alt="School campus 1" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="campus 2.jpg" class="d-block w-100 picture-hover" alt="School campus 2" style="height: 250px; object-fit: cover;">
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselCampus" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselCampus" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- School Footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row">
+
+                <!-- About School -->
+                <div class="col-md-4 footer-section">
+
+                    <h4>Saint Andrews Secondary School</h4>
+
+                    <p>
+                        Building Knowledge, Discipline and a Brighter
+                        Future through Quality Education.
+                    </p>
+
+                    <p>
+                        We are committed to providing quality education
+                        and developing responsible future leaders.
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+                <div class="col-md-4 footer-section">
+
+                    <h4>Quick Links</h4>
+
+                    <ul>
+
+                        <li><a href="#">Home</a></li>
+
+                        <li><a href="#">About School</a></li>
+
+                        <li><a href="#">Academics</a></li>
+
+                        <li><a href="#">Classes</a></li>
+
+                        <li><a href="#">School News</a></li>
+
+                        <li><a href="#">Library</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Contact Information -->
+                <div class="col-md-4 footer-section">
+
+                    <h4>Contact Information</h4>
+
+                    <p>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Saint Andrews Secondary School
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-envelope"></i>
+                        info@saintandrews.com
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        +265 883894918
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-clock"></i>
+                        Monday - Friday
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Footer bottom -->
+            <hr>
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; 2026 Saint Andrews Secondary School.
+                    All Rights Reserved.
+                </p>
+
+                <p>
+                    Quality Education for a Brighter Future.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="js/bootstrap.bundle.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Classes | Saint Andrews Secondary School</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Website icon -->
+    <link rel="icon" type="image/png" href="logo.png" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- Classes page styles -->
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .form-block {
+        scroll-margin-top: 140px;
+      }
+      .form-block .card {
+        height: 100%;
+        transition: box-shadow 0.4s;
+      }
+      .form-block:target .card {
+        box-shadow: 0 0 0 3px rgb(97, 93, 145);
+      }
+      .dropdown-toggle::after {
+        display: inline-block;
+        margin-left: 0.4em;
+        vertical-align: 0.2em;
+        content: "";
+        border-top: 0.35em solid;
+        border-right: 0.35em solid transparent;
+        border-left: 0.35em solid transparent;
+        border-bottom: 0;
+      }
+      .dropdown-menu {
+        z-index: 1050;
+      }
+      .level-title {
+        border-left: 6px solid rgb(97, 93, 145);
+        padding-left: 12px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navigation bar -->
+    <nav
+      class="navbar navbar-expand-lg sticky-top"
+      style="background-color: rgb(97, 93, 145)"
+    >
+      <div class="container-fluid d-flex flex-column">
+        <!-- Logo and school name -->
+        <div class="d-flex align-items-center mb-2">
+          <img src="logo.png" alt="Saint Andrews logo" width="50" height="50" />
+
+          <h5 class="ms-2 mb-0">Saint Andrews Secondary School</h5>
+        </div>
+
+        <!-- Navigation and search section -->
+        <div
+          class="w-100 d-flex align-items-center justify-content-between flex-wrap"
+        >
+          <!-- Mobile toggle button -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarScroll"
+            aria-controls="navbarScroll"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarScroll">
+            <!-- Navigation tabs -->
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item me-3">
+                <a class="nav-link" href="index.html"> Home </a>
+              </li>
+
+              <li class="nav-item me-3">
+                <a class="nav-link" href="About school .html"> About School </a>
+              </li>
+
+              <li class="nav-item me-3">
+                <a class="nav-link" href="Academics.html"> Academics </a>
+              </li>
+
+              <li class="nav-item dropdown me-3">
+                <a
+                  class="nav-link dropdown-toggle active"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Classes
+                </a>
+
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="classes.html">All Classes</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li><a class="dropdown-item" href="classes.html#form1">Form 1</a></li>
+                  <li><a class="dropdown-item" href="classes.html#form2">Form 2</a></li>
+                  <li><a class="dropdown-item" href="classes.html#form3">Form 3</a></li>
+                  <li><a class="dropdown-item" href="classes.html#form4">Form 4</a></li>
+                </ul>
+              </li>
+            </ul>
+            <!-- Social media icons -->
+            <div class="navbar-social">
+              <a href="https://www.facebook.com/" target="_blank">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+
+              <a href="https://www.instagram.com/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a href="https://www.youtube.com/" target="_blank">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+
+              <a href="https://www.tiktok.com/" target="_blank">
+                <i class="fa-brands fa-tiktok"></i>
+              </a>
+
+              <a href="https://x.com/" target="_blank">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+            </div>
+
+            <!-- Search bar -->
+            <form class="d-flex me-3">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+
+              <button class="btn btn-dark" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page title -->
+    <section class="container mt-5 mb-4">
+      <h1 class="text-center">Our Classes</h1>
+      <p class="text-center">
+        Saint Andrews Secondary School teaches students in two levels: the
+        Junior Level (Form 1 and Form 2) and the Senior Level (Form 3 and
+        Form 4).
+      </p>
+    </section>
+
+    <!-- Junior Level -->
+    <section class="container mb-5">
+      <h2 class="level-title mb-4">Junior Level</h2>
+
+      <div class="row g-4">
+        <div class="col-md-6 form-block" id="form1">
+          <div class="card">
+            <img
+              src="form 1.jpg"
+              class="card-img-top"
+              alt="Form 1 students"
+              style="height: 250px; object-fit: cover"
+            />
+
+            <div class="card-body">
+              <h3><i class="fa-solid fa-seedling"></i> Form 1</h3>
+              <p class="text-muted">Junior Level</p>
+              <p>Form 1 is the first year of secondary school. Students settle into school life, build strong study habits and lay the foundation for all their later subjects.</p>
+
+              <h6>Subjects</h6>
+              <p><span class="badge bg-secondary me-1 mb-1">English</span><span class="badge bg-secondary me-1 mb-1">Mathematics</span><span class="badge bg-secondary me-1 mb-1">Chichewa</span><span class="badge bg-secondary me-1 mb-1">Biology</span><span class="badge bg-secondary me-1 mb-1">Chemistry</span><span class="badge bg-secondary me-1 mb-1">Physics</span><span class="badge bg-secondary me-1 mb-1">Geography</span><span class="badge bg-secondary me-1 mb-1">History</span><span class="badge bg-secondary me-1 mb-1">Computer Studies</span><span class="badge bg-secondary me-1 mb-1">Physical Education</span></p>
+
+              <h6>Highlights</h6>
+              <ul>
+                  <li>Orientation programme for new students</li>
+                  <li>Focus on reading, writing and number skills</li>
+                  <li>Clubs, sports and house activities</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 form-block" id="form2">
+          <div class="card">
+            <img
+              src="form 2.jpg"
+              class="card-img-top"
+              alt="Form 2 students"
+              style="height: 250px; object-fit: cover"
+            />
+
+            <div class="card-body">
+              <h3><i class="fa-solid fa-book-open"></i> Form 2</h3>
+              <p class="text-muted">Junior Level</p>
+              <p>In Form 2 students deepen what they learned in Form 1, begin to think about their strengths and prepare to choose their subjects for the senior level.</p>
+
+              <h6>Subjects</h6>
+              <p><span class="badge bg-secondary me-1 mb-1">English</span><span class="badge bg-secondary me-1 mb-1">Mathematics</span><span class="badge bg-secondary me-1 mb-1">Chichewa</span><span class="badge bg-secondary me-1 mb-1">Biology</span><span class="badge bg-secondary me-1 mb-1">Chemistry</span><span class="badge bg-secondary me-1 mb-1">Physics</span><span class="badge bg-secondary me-1 mb-1">Geography</span><span class="badge bg-secondary me-1 mb-1">History</span><span class="badge bg-secondary me-1 mb-1">Computer Studies</span><span class="badge bg-secondary me-1 mb-1">Physical Education</span></p>
+
+              <h6>Highlights</h6>
+              <ul>
+                  <li>Stronger focus on science practicals and projects</li>
+                  <li>Guidance on choosing senior level subjects</li>
+                  <li>Leadership roles such as class monitors</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Senior Level -->
+    <section class="container mb-5">
+      <h2 class="level-title mb-4">Senior Level</h2>
+
+      <div class="row g-4">
+        <div class="col-md-6 form-block" id="form3">
+          <div class="card">
+            <img
+              src="students-field.jpg"
+              class="card-img-top"
+              alt="Form 3 students"
+              style="height: 250px; object-fit: cover"
+            />
+
+            <div class="card-body">
+              <h3><i class="fa-solid fa-flask"></i> Form 3</h3>
+              <p class="text-muted">Senior Level</p>
+              <p>Form 3 begins the senior level. Students follow their chosen subjects in greater depth and start preparing for their final examinations.</p>
+
+              <h6>Subjects</h6>
+              <p><span class="badge bg-secondary me-1 mb-1">English</span><span class="badge bg-secondary me-1 mb-1">Mathematics</span><span class="badge bg-secondary me-1 mb-1">Sciences</span><span class="badge bg-secondary me-1 mb-1">Humanities</span><span class="badge bg-secondary me-1 mb-1">Business</span><span class="badge bg-secondary me-1 mb-1">Computer Studies</span></p>
+
+              <h6>Highlights</h6>
+              <ul>
+                  <li>Subject choices guided by teachers and parents</li>
+                  <li>Regular tests and mock assessments</li>
+                  <li>Career guidance sessions</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 form-block" id="form4">
+          <div class="card">
+            <img
+              src="form 4.jpg"
+              class="card-img-top"
+              alt="Form 4 students"
+              style="height: 250px; object-fit: cover"
+            />
+
+            <div class="card-body">
+              <h3><i class="fa-solid fa-graduation-cap"></i> Form 4</h3>
+              <p class="text-muted">Senior Level</p>
+              <p>Form 4 is the final year. Students focus on revision and final examinations, and prepare for the next step in their education or career.</p>
+
+              <h6>Subjects</h6>
+              <p><span class="badge bg-secondary me-1 mb-1">English</span><span class="badge bg-secondary me-1 mb-1">Mathematics</span><span class="badge bg-secondary me-1 mb-1">Sciences</span><span class="badge bg-secondary me-1 mb-1">Humanities</span><span class="badge bg-secondary me-1 mb-1">Business</span><span class="badge bg-secondary me-1 mb-1">Computer Studies</span></p>
+
+              <h6>Highlights</h6>
+              <ul>
+                  <li>Revision programme and extra lessons</li>
+                  <li>Final examinations</li>
+                  <li>Support with university and career applications</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- School Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <!-- About School -->
+          <div class="col-md-4 footer-section">
+            <h4>Saint Andrews Secondary School</h4>
+
+            <p>
+              Building Knowledge, Discipline and a Brighter Future through
+              Quality Education.
+            </p>
+
+            <p>
+              We are committed to providing quality education and developing
+              responsible future leaders.
+            </p>
+          </div>
+
+          <!-- Contact Information -->
+          <div class="col-md-4 footer-section">
+            <h4>Contact Information</h4>
+
+            <p>
+              <i class="fa-solid fa-location-dot"></i>
+              Saint Andrews Secondary School
+            </p>
+
+            <p>
+              <i class="fa-solid fa-envelope"></i>
+              info@saintandrews.com
+            </p>
+
+            <p>
+              <i class="fa-solid fa-phone"></i>
+              +265  883894918
+            </p>
+
+            <p>
+              <i class="fa-solid fa-clock"></i>
+              Monday - Friday
+            </p>
+          </div>
+        </div>
+
+        <!-- Footer bottom -->
+        <hr />
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Saint Andrews Secondary School. All Rights Reserved.
+          </p>
+
+          <p>Quality Education for a Brighter Future.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="js/bootstrap.bundle.js"></script>
+
+    <!-- Close the mobile menu after choosing a form -->
+    <script>
+      document
+        .querySelectorAll(".dropdown-menu .dropdown-item")
+        .forEach(function (link) {
+          link.addEventListener("click", function () {
+            var nav = document.getElementById("navbarScroll");
+            if (nav.classList.contains("show")) {
+              bootstrap.Collapse.getOrCreateInstance(nav).hide();
+            }
+          });
+        });
+    </script>
+  </body>
+</html>

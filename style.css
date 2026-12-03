@@ -1,0 +1,289 @@
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background-color: rgb(97, 93, 145);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Navbar container */
+.navbar .container-fluid {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start ;
+}
+
+/* Logo and school name */
+.navbar .container-fluid > div:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 5px ;
+}
+
+/* School name */
+.navbar h5 {
+    color: black;
+    font-weight: bold;
+}
+
+/* Navigation links */
+.navbar .nav-link {
+    color: black;
+    font-weight: 500;
+}
+
+/* Navigation hover effect */
+.navbar .nav-link:hover {
+    color: white;
+}
+
+/* Social media icons */
+.navbar-social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-right: 20px;
+}
+
+.navbar-social a {
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Social media hover */
+.navbar-social a:hover {
+    color: white;
+    transform: scale(1.2);
+}
+
+
+/*  WELCOME SECTION */
+
+.welcome {
+    padding-left: 30px;
+}
+
+.welcome h1 {
+    font-size: 500%;
+    font-weight: 900;
+    color: rgb(97, 93, 145);
+}
+
+.welcome p {
+    font-size: 150%;
+}
+
+
+/* SCHOOL LOGO ON SLIDER */
+
+.school {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+    z-index: 10;
+}
+
+
+/*  SCHOOL PICTURES */
+
+.row img {
+    transition: transform 0.3s ease;
+}
+
+.row img:hover {
+    transform: scale(1.1);
+}
+
+
+/*FOOTER STYLING*/
+
+.footer {
+    background-color: rgb(97, 93, 145);
+    color: white;
+    width: 100%;
+    min-height: 400px;
+    padding: 60px 20px 20px;
+    margin-top: 50px;
+    box-sizing: border-box;
+}
+
+/* Footer headings */
+.footer-section h4 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Footer paragraphs */
+.footer-section p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Footer lists */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Footer list spacing */
+.footer-section ul li {
+    margin-bottom: 12px;
+}
+
+/* Footer links */
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Footer link hover */
+.footer-section ul li a:hover {
+    color: black;
+    padding-left: 5px;
+}
+
+/* Footer contact icons */
+.footer-section i {
+    margin-right: 8px;
+}
+
+/* Footer horizontal line */
+.footer hr {
+    border-color: white;
+    margin-top: 30px;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.footer-bottom p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE DESIGN (using @media rule)*/
+
+@media (max-width: 991px) {
+
+    .navbar-social {
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    /* Welcome heading */
+    .welcome h1 {
+        font-size: 250%;
+    }
+
+    .welcome p {
+        font-size: 110%;
+    }
+
+    /* Slider logo */
+    .school {
+        width: 180px;
+        height: 180px;
+        top: 20px;
+        right: 15px;
+    }
+
+    /* Footer spacing */
+    .footer {
+        padding: 35px 20px 20px;
+    }
+
+    .footer-section {
+        margin-bottom: 25px;
+    }
+
+}
+
+/*css for academics content*/
+.figure-img {
+    width: 1000px;
+    height: 500px;
+    object-fit: cover;
+    padding: 20px;
+}
+.academics-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px;
+}
+
+.academics-content img {
+    width: 600px;
+    height: 500px;
+    object-fit: cover;
+}
+
+.academics-caption {
+    flex: 1;
+}
+
+.academics-caption h3{
+    font-size: 300%;
+    color: rgb(97, 93, 145) ;
+}
+
+.academics-caption p{
+    font-size: 120%;
+}
+
+/* The accordion Part*/
+.Accodion{
+    margin: 0px 300px;
+}
+
+.Accodion{
+    width: 90%;
+    margin: 30px auto;
+    border: 2px solid #615D99;
+    border-radius: 5px;
+}
+
+.academic-level{
+    text-align: center;
+}
+
+/* MOBILE MENU BUTTON */
+@media (max-width: 991px) {
+
+    .navbar-toggler {
+        display: flex ;
+        align-items: center;
+        gap: 8px;
+        border: 2px solid white ;
+        background-color: rgba(255, 255, 255, 0.2) ;
+        padding: 6px 12px;
+    }
+
+    .navbar-toggler::after {
+        content: "Menu";
+        color: white;
+        font-weight: bold;
+    }
+
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") ;
+    }
+}

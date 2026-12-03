@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Saint Andrews Secondary School</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Website icon -->
+    <link rel="icon" type="image/png" href="logo.png" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Navigation bar -->
+    <nav
+      class="navbar navbar-expand-lg sticky-top"
+      style="background-color: rgb(97, 93, 145)"
+    >
+      <div class="container-fluid d-flex flex-column">
+        <!-- Logo and school name -->
+        <div class="d-flex align-items-center mb-2">
+          <img src="logo.png" alt="Saint Andrews logo" width="50" height="50" />
+
+          <h5 class="ms-2 mb-0">Saint Andrews Secondary School</h5>
+        </div>
+
+        <!-- Navigation and search section -->
+        <div
+          class="w-100 d-flex align-items-center justify-content-between flex-wrap"
+        >
+          <!-- Mobile toggle button -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarScroll"
+            aria-controls="navbarScroll"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarScroll">
+            <!-- Navigation tabs -->
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item me-3">
+                <a class="nav-link active" href="index.html"> Home </a>
+              </li>
+
+              <li class="nav-item me-3">
+                <a class="nav-link" href="About school .html"> About School </a>
+              </li>
+
+              <li class="nav-item me-3">
+                <a class="nav-link" href="Academics.html"> Academics </a>
+              </li>
+
+              <li class="nav-item me-3">
+                            <a class="nav-link" href="classes.html">
+                                Classes
+                            </a>
+
+              
+            </ul>
+            <!-- Social media icons -->
+            <div class="navbar-social">
+              <a href="https://www.facebook.com/" target="_blank">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+
+              <a href="https://www.instagram.com/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a href="https://www.youtube.com/" target="_blank">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+
+              <a href="https://www.tiktok.com/" target="_blank">
+                <i class="fa-brands fa-tiktok"></i>
+              </a>
+
+              <a href="https://x.com/" target="_blank">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+            </div>
+
+            <!-- Search bar -->
+            <form class="d-flex me-3">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+
+              <button class="btn btn-dark" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+   <!-- Starting from Academics -->
+<div class="d-flex align-items-center gap-4 academics-content">
+
+    <img src="subjects.jpg" class="rounded" alt="School subjects">
+
+    <div class="academics-caption">
+        <h3>Academic Subjects</h3>
+        <p>
+            Our school offers a variety of subjects to help
+            students develop their knowledge and skills including;
+        </p>
+       <ul>
+        <li>Mathematics</li>
+         <li>History</li>
+         <li>Social Studies</li>
+         <li>Chemistry</li>
+         <li>Life Skills</li>
+         <li>Biology</li>
+         <li>English</li>
+         <li>Agriculture</li>
+         <li>Physics</li>
+         <li>Bible Knowledge</li>
+         <li>Geography</li>
+         <li>French</li>
+         <li>Bussiness Studies</li>
+         <li>Computer Studies</li>
+       </ul>
+    </div>
+
+    
+
+</div>
+
+<br>
+<br>
+<!--accordion-->
+<h1 class="academic-level">Academic levels</h1>
+<div
+ class="Accodion">
+<div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingOne">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Junior  Level
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"> <ul>
+        <li>Form 1</li>
+        <li>Form 2</li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="flush-headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Senior Level
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"><ul>
+        <li>Form 3</li>
+        <li>Form 4</li>
+      </ul></div>
+    </div>
+  </div>
+  
+    <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the third item's accordion body. Nothing more exciting happening here in terms of content, but just filling up the space to make it look, at least at first glance, a bit more representative of how this would look in a real-world application.</div>
+    </div>
+  </div>
+
+</div></div>
+<br>
+<br>
+
+<!-- Our labolatories-->
+ 
+    <section class="container mb-5">
+        <h2 class="text-center mb-4">Our School Labolatories</h2>
+        <p>Having computer, biology, and chemistry laboratories in a school turns abstract textbook lessons into hands-on skills, better exam performance, and future career readiness. Together, these spaces help students learn by doing rather than simply memorizing notes.</p>
+      
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="computer.jpg" class="card-img-top" alt="Breakfast" />
+
+            <div class="card-body text-center">
+              <h5>Computer Lab</h5>
+              <p>Developing computer skills through hand-on learning</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <img src="Bio.jpg" class="card-img-top" alt="Lunch" />
+
+            <div class="card-body text-center">
+              <h5>Biology Lab</h5>
+              <p>Learning living organisms through practical experiments </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <img src="Chemii.jpeg" class="card-img-top" alt="Supper" />
+
+            <div class="card-body text-center">
+              <h5>Chemistry Lab</h5>
+              <p>Exproling chemical reactions throught practical experiments</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- School Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <!-- About School -->
+          <div class="col-md-4 footer-section">
+            <h4>Saint Andrews Secondary School</h4>
+
+            <p>
+              Building Knowledge, Discipline and a Brighter Future through
+              Quality Education.
+            </p>
+
+            <p>
+              We are committed to providing quality education and developing
+              responsible future leaders.
+            </p>
+          </div>
+
+          <!-- Contact Information -->
+          <div class="col-md-4 footer-section">
+            <h4>Contact Information</h4>
+
+            <p>
+              <i class="fa-solid fa-location-dot"></i>
+              Saint Andrews Secondary School
+            </p>
+
+            <p>
+              <i class="fa-solid fa-envelope"></i>
+              info@saintandrews.com
+            </p>
+
+            <p>
+              <i class="fa-solid fa-phone"></i>
+              +265 883894918
+            </p>
+
+            <p>
+              <i class="fa-solid fa-clock"></i>
+              Monday - Friday
+            </p>
+          </div>
+        </div>
+
+        <!-- Footer bottom -->
+        <hr />
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Saint Andrews Secondary School. All Rights Reserved.
+          </p>
+
+          <p>Quality Education for a Brighter Future.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="js/bootstrap.bundle.js"></script>
+  </body>
+</html>
